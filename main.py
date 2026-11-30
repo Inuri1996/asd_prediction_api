@@ -5,7 +5,7 @@ import pickle
 
 app = FastAPI(title="ASD AR Learning - Level Prediction API")
 
-with open('final_model.pkl', 'rb') as f:
+with open('asd_level_model.pkl', 'rb') as f:
     saved = pickle.load(f)
 
 class StudentScores(BaseModel):
